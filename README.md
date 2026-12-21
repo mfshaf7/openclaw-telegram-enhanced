@@ -57,8 +57,8 @@ Telegram behavior is mostly evidenced through packaging, logs, and real runtime
 checks rather than a dedicated metrics surface.
 
 - package and repo validation:
-  - `npm run test:standalone`
-  - `npm run test:bundle`
+  - `npm run test:standalone` includes approval actions and callback size limits
+  - `npm run test:bundle` requires the matching OpenClaw source tree, SDK and shared test helpers
   - `npm run validate:repo-docs`
   - `npm run validate:governance-docs`
   - `npm run validate:change-record-requirement`
